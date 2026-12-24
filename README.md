@@ -1,4 +1,4 @@
-<div align="center"> <img width="300" height="260" src="https://www.image2url.com/r2/default/images/1798086663720-c6733e02-5e24-4c38-9568-8ee9c6475693.png" /> 
+<div align="center"> <img width="400" height="460" src="https://www.image2url.com/r2/default/images/1798086663720-c6733e02-5e24-4c38-9568-8ee9c6475693.png" /> 
 
  ${\textsf{\color{##BAC4FF}enfp 4w3}}$
 
