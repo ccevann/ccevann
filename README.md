@@ -2,7 +2,7 @@
 
  ${\textsf{\color{##BAC4FF}enfp 4w3}}$
 
- ${\textsf{\color{#121212}「}}$ <a href="https://ccevan.straw.page/">strawpage</a> ${\textsf{\color{#FAF0DE}∶}}$ ${\textsf{\color{#595959} }}$ <a href="https://open.spotify.com/user/31ad7ewaazyy355wxptmrcum3kzq?si=97772c5df1574b71">spotify</a> 
+ ${\textsf{\color{#121212}「}}$ <a href="https://ccevan.straw.page/">strawpage</a> ${\textsf{\color{#88A4AF}∶}}$ ${\textsf{\color{#595959} }}$ <a href="https://open.spotify.com/user/31ad7ewaazyy355wxptmrcum3kzq?si=97772c5df1574b71">spotify</a> 
  <br></br><img src="https://komarev.com/ghpvc/?username=ccevann&label=my pawns&color=88A4AF
 186,196,255&base=67676767&186,196,255&style=for-the-badge">
 
