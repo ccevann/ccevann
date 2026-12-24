@@ -3,6 +3,7 @@
  ${\textsf{\color{##BAC4FF}enfp 4w3}}$
 
  ${\textsf{\color{#121212}「}}$ <a href="https://ccevan.straw.page/">strawpage</a> ${\textsf{\color{#FAF0DE}∶}}$ ${\textsf{\color{#595959} }}$ <a href="https://open.spotify.com/user/31ad7ewaazyy355wxptmrcum3kzq?si=97772c5df1574b71">spotify</a> 
- <br></br><img src="https://komarev.com/ghpvc/?username=Iiminal&label=my pawns&color=ad4400&base=67676767&style=for-the-badge">
+ <br></br><img src="https://komarev.com/ghpvc/?username=Iiminal&label=my pawns&color=#BAC4FF
+186,196,255&base=#BAC4FF186,196,255&style=for-the-badge">
 
  [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31ad7ewaazyy355wxptmrcum3kzq&cover_image=true&theme=natemoo-re&show_offline=true&background_color=#BAC4FF&interchange=false&bar_color=#BAC4FF&bar_color_cover=true)](https://github.com/kittinan/spotify-github-profile)
