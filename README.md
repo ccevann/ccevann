@@ -1,6 +1,6 @@
 <div align="center"> <img width="300" height="260" src="https://www.image2url.com/r2/default/images/1798086663720-c6733e02-5e24-4c38-9568-8ee9c6475693.png" /> 
 
- ${\textsf{\color{#d7942c}enfp 4w3}}$
+ ${\textsf{\color{##BAC4FF}enfp 4w3}}$
 
  ${\textsf{\color{#121212}「}}$ <a href="https://ccevan.straw.page/">strawpage</a> ${\textsf{\color{#FAF0DE}∶}}$ ${\textsf{\color{#595959} }}$ <a href="https://open.spotify.com/user/31ad7ewaazyy355wxptmrcum3kzq?si=97772c5df1574b71">spotify</a> 
  <br></br><img src="https://komarev.com/ghpvc/?username=Iiminal&label=my pawns&color=ad4400&base=67676767&style=for-the-badge">
